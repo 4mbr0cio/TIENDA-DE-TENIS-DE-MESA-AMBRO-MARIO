@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns="http://javafx.com/javafx/21.0.5" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="cl.duoc.tenis.controlador.CarritoController" spacing="12" prefWidth="780" prefHeight="440"
+      style="-fx-padding: 16;">
+    <Label text="Carrito de compra" style="-fx-font-size: 22px; -fx-font-weight: bold;" />
+    <TableView fx:id="tabla" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colSku" text="SKU" prefWidth="100" />
+            <TableColumn fx:id="colDescripcion" text="Descripción" prefWidth="335" />
+            <TableColumn fx:id="colCantidad" text="Cant." prefWidth="70" />
+            <TableColumn fx:id="colUnitario" text="Precio unit." prefWidth="110" />
+            <TableColumn fx:id="colSubtotal" text="Subtotal" prefWidth="115" />
+        </columns>
+    </TableView>
+    <Label fx:id="total" style="-fx-font-size: 17px; -fx-font-weight: bold;" />
+    <Label fx:id="estado" wrapText="true" />
+    <HBox spacing="10">
+        <Button fx:id="quitarBtn" text="Quitar selección" onAction="#quitar" />
+        <Button fx:id="vaciarBtn" text="Vaciar carrito" onAction="#vaciar" />
+        <Button fx:id="volverBtn" text="Volver al catálogo" onAction="#cerrar" />
+    </HBox>
+</VBox>
